@@ -22,6 +22,17 @@
 
 ---
 
+## 🔬 دراسات الحالة — Case Studies
+
+> تحليل معمق لمشاكل حقيقية من بيئات الـ Production — مع رحلة التطوير الكاملة من الكود الساذج إلى الحل الجاهز للإنتاج.
+> كل Case Study متوفرة بالعربي والإنجليزي.
+
+| الكود | العنوان | التصنيف | الصعوبة |
+|-------|---------|---------|---------|
+| [CS-001](./case-studies/ar/CS-001-concurrent-token-refresh-race-condition.md) | Concurrent Token Refresh Race Condition | Security / Auth / Networking | متوسط–متقدم |
+
+---
+
 ## 📁 القسم الأول: Dart & Concurrency
 ### الإيفنت لوب والثريدز
 
